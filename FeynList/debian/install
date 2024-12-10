@@ -1,0 +1,4 @@
+# Install the Python package into the site-packages directory
+feynlist /usr/lib/python3/dist-packages/
+# Install the executable script into the bin directory
+bin/feynlist_run /usr/bin/
