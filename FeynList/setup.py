@@ -14,12 +14,12 @@ setup(
             'feynlist = FeynList.feynlist:main',
         ],
     },
-    author='Your Name',
-    author_email='your.email@example.com',
-    description='A short description of your project',
-    long_description=open('README.md').read(),  # Assuming you have a README.md
+    author='Abeeb Awotunde',
+    author_email='awotundeabeeb17@gmail.com',
+    description='FeynList is a task management application designed to streamline your workflow.',
+    long_description=open('README.md').read(),
     long_description_content_type='text/markdown',
-    url='https://github.com/yourusername/FeynList',  # Replace with your project's URL
+    url='https://github.com/abeeb-cloud/FeynList',
     classifiers=[
         'Development Status :: 3 - Alpha',
         'Intended Audience :: Developers',
