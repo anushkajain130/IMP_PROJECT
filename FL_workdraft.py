@@ -674,6 +674,8 @@ def main():
         print(f"Canvas yview_scroll called with units={scroll_units}")
     print("Platform is Linux (Ubuntu), binding to <MouseWheel>")
     canvas.bind_all("<MouseWheel>", on_mousewheel)
+    points_label = ttk.Label(root, text="Total Points: 0", font=("Montserrat", font_size + 2))
+    points_label.pack(pady=10, side="left", padx=10)
     initialize_task_manager()
     for task_index, task in enumerate(tasks):
         task_frame = ttk.Frame(scrollable_frame)
@@ -717,8 +719,6 @@ def main():
                 slider.pack(side="left", padx=10)
                 slider_label = ttk.Label(subtask_frame, text=str(slider_var.get()), font=("Montserrat", font_size))
                 slider_label.pack(side="left", padx=5)
-    points_label = ttk.Label(root, text="Total Points: 0", font=("Montserrat", font_size + 2))
-    points_label.pack(pady=10, side="left", padx=10)
     btn_frame = ttk.Frame(root, padding="10")
     btn_frame.pack(pady=10, side="left", padx=10)
     ttk.Button(btn_frame, text="Load Database", command=load_database).pack(side="left", padx=5)
