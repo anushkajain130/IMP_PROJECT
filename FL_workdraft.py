@@ -621,6 +621,7 @@ def main():
     from ttkthemes import ThemedStyle
     style = ThemedStyle(root)
     style.set_theme("adapta")
+    
     style.configure("TButton", background="#007BFF", foreground="black", font=("Montserrat", 12), borderwidth=0)
     style.map("TButton", background=[("active", "#0056b3")])
     style.configure("TLabel", background="#f4f4f4", font=("Montserrat", 12))
