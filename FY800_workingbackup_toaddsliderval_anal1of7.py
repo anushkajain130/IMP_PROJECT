@@ -283,13 +283,6 @@ def reset_task_file():
 
         # Reset the task list and file
         with open("task_status.txt", "w") as f:
-            # Rewrite the task statuses
-            for task in tasks:
-                task_status = f"{task['task']}:\n"
-                for subtask in task["subtasks"]:
-                    task_status += f"  - {subtask['subtask']} | {subtask['completed']}\n"
-                f.write(task_status)
-
             # Save the current date as the last saved date
             f.write(f"LAST_SAVED_DATE|{current_date}\n")
         
