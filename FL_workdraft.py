@@ -337,7 +337,6 @@ def save_task_status():
     # Save to CSV
     database_tasks_daily.to_csv("FL_tasks_daily.csv", index=False)
     print(f"Task status saved to {CSV_FILE_NAME_TASKS_DAILY}")
-    calculate_discipline()
 
 
 def update_task_master():
@@ -415,7 +414,6 @@ def calculate_total_points():
                     total_points += subtask["slider_val"]
                 else:
                     total_points += subtask["points"]
-    points_label.config(text=f"Total Points: {total_points}")
     return total_points
 def toggle_subtask(task_index, subtask_index, slider_var=None, slider_label=None):
     global database_hrmaster, database_tasks_daily
@@ -463,7 +461,6 @@ def toggle_subtask(task_index, subtask_index, slider_var=None, slider_label=None
     
     # Recalculate analytics or total points if needed
     calculate_total_points()
-    calculate_analytics()
 
 def update_slider_value(value, task_index, subtask_index):
     tasks[task_index]['subtasks'][subtask_index]['slider_val'] = int(float(value))
