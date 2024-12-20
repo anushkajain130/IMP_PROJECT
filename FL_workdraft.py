@@ -493,43 +493,28 @@ def calculate_discipline():
     else:
         last_completed_index = None  # No completed subtasks
 
-    # Filter rows up to the last completed subtask
-    if last_completed_index is not None:
-        relevant_tasks = sit_tasks.loc[:last_completed_index]
-    else:
-        relevant_tasks = sit_tasks.iloc[0:0]  # Empty DataFrame if no completed tasks
-
     # Calculate discipline_day as the sum of (scored points / total points)
     discipline_day = 0
     scored_points = 0  # Initialize scored_points
     total_points = 0   # Initialize total_points
-    if not relevant_tasks.empty:
+    if not sit_tasks.empty:
         scored_points = 0
         total_points = 0
-        for _, row in relevant_tasks.iterrows():
+        for _, row in sit_tasks.iterrows():
             scored_points += row['Points'] if 'SliderVal' in row and row['SliderVal'] > 0 else row['Points']
             total_points += row['Points']
         discipline_day = scored_points / total_points
     print("score,total",scored_points,total_points)
     # Convert to percentage
-    discipline_day = discipline_day * 100 if not relevant_tasks.empty else 0
-
-    # Fetch yesterday's discipline value from FL_analytics_master
-    today = datetime.now().strftime('%Y-%m-%d')
-    yesterday = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
-    yesterday_discipline = database_analytics_master.loc[database_analytics_master['Date'] == yesterday, 'Discipline']
-    yesterday_discipline = yesterday_discipline.iloc[0] if not yesterday_discipline.empty else 0
-
-    # Calculate final discipline as the average of today's discipline_day and yesterday's discipline
-    discipline = (discipline_day + yesterday_discipline) / 2
-    print("discipline toadya nd yesterday",discipline_day,yesterday_discipline)
+    discipline_day = discipline_day * 100 if not sit_tasks.empty else 0
 
     # Update `FL_analytics_master`
+    today = datetime.now().strftime('%Y-%m-%d')
     if today in database_analytics_master['Date'].values:
-        database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'] = discipline
+        database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'] = discipline_day
         database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline_day'] = discipline_day
     else:
-        new_row = {'Date': today, 'Discipline': discipline, 'Discipline_day': discipline_day}
+        new_row = {'Date': today, 'Discipline': discipline_day, 'Discipline_day': discipline_day}
         database_analytics_master = pd.concat([database_analytics_master, pd.DataFrame([new_row])], ignore_index=True)
 
     # Save changes to FL_analytics_master.csv
@@ -545,15 +530,13 @@ def calculate_discipline():
 def Respect_Calculation():
     global database_analytics_master, problem_solving_rem_label, retention_stk_label, discipline_label
     today = datetime.now().strftime('%Y-%m-%d')
-    days_to_check = [today, (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d'),
-                     (datetime.now() - timedelta(days=2)).strftime('%Y-%m-%d')]
-    ps_sum = database_analytics_master.loc[database_analytics_master['Date'].isin(days_to_check), 'PS_hrs'].sum()
+    ps_today = database_analytics_master.loc[database_analytics_master['Date'] == today, 'PS_hrs'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'PS_hrs'].empty else 0
     discipline = database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'].empty else 0
-    retention_stk = database_analytics_master['Reten_Streak'].iloc[-1] if not database_analytics_master.empty else 0
-    Respect_today= (discipline**(1/3))*(ps_sum**(1/3))*(retention_stk**(1/3))
+    retention_stk = database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'].empty else 0
+    Respect_today= (discipline**(1/3))*(ps_today**(1/3))*(retention_stk**(1/3))
     return Respect_today
 def calculate_analytics():
-    global database_analytics_master, alertness_label, problem_solving_rem_label, retention_stk_label
+    global database_analytics_master, alertness_label, problem_solving_rem_label, retention_stk_label, respect_label
 
     today = datetime.now().strftime('%Y-%m-%d')
     yesterday = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
@@ -576,8 +559,9 @@ def calculate_analytics():
 
     alertness_today = (attentiveness_scored / attentiveness_total * 100) if attentiveness_total > 0 else 0
     alertness = (0.25 * alertness_yesterday) + (0.75 * alertness_today)
-    ps_today = calculate_ps_today() # Calculate PS_today from tasks
+    ps_today = calculate_ps_today()  # Calculate PS_today from tasks
     calculate_discipline()  # Trigger discipline calculation
+    respect_today = Respect_Calculation()
 
     # Update `PS_hrs` in `FL_analytics_master.csv`
     if today in database_analytics_master['Date'].values:
@@ -587,13 +571,12 @@ def calculate_analytics():
         # Increment Reten_Streak if the date is different from the last entry
         last_date = database_analytics_master['Date'].iloc[-1] if not database_analytics_master.empty else None
         if last_date != today:
-            database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'] += 1
+            database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'] = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if not database_analytics_master.empty else 1
     else:
         # Increment Reten_Streak if the date is different from the last entry
-        reten_streak = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if last_date != today and not database_analytics_master.empty else 1
-        reten_streak = 1 if last_date != today else 0
+        reten_streak = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if not database_analytics_master.empty else 1
         new_row = {'Date': today, 'Alertness': alertness, 'PS_hrs': ps_today, 'Happiness': 0,
-                   'Discipline': 0, 'Respect': 0, 'Respect_ile': 0, 'Reten_Streak': reten_streak, 'F_ile_day': 0}
+                   'Discipline': 0, 'Respect': respect_today, 'Respect_ile': 0, 'Reten_Streak': reten_streak, 'F_ile_day': 0}
         database_analytics_master = pd.concat([database_analytics_master, pd.DataFrame([new_row])], ignore_index=True)
 
     database_analytics_master.to_csv("FL_analytics_master.csv", index=False)
@@ -611,8 +594,12 @@ def calculate_analytics():
         retention_stk_label.config(text=f"Retention Stk: {database_analytics_master['Reten_Streak'].iloc[-1]}")
     else:
         print(f"Retention streak label not initialized")
+    if 'respect_label' in globals():
+        respect_label.config(text=f"Respect: {respect_today:.2f}")
+    else:
+        print(f"Respect label not initialized")
     print(database_tasks_daily[['Subtask', 'Completed', 'SliderVal', 'Points']])
-    print(database_analytics_master[['Date', 'Alertness', 'PS_hrs', 'Reten_Streak']])
+    print(database_analytics_master[['Date', 'Alertness', 'PS_hrs', 'Reten_Streak', 'Discipline', 'Respect']])
     print(f"Attentiveness_scored: {attentiveness_scored}, Attentiveness_total: {attentiveness_total}, alertness_today: {alertness_today}")
 def main():
     global root, points_label, scrollable_frame, canvas, alertness_label, tasks, problem_solving_rem_label, retention_stk_label, discipline_label, respect_label
