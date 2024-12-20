@@ -522,11 +522,12 @@ def calculate_discipline():
 
     # Update discipline label in the GUI
     if 'discipline_label' in globals():
-        discipline_label.config(text=f"Discipline: {discipline:.2f}")
+        discipline_label.config(text=f"Discipline: {discipline_day:.2f}")
     else:
         print("Discipline label not initialized.")
     
-    print(f"Discipline_day: {discipline_day:.2f}, Discipline: {discipline:.2f}")
+    print(f"Discipline_day: {discipline_day:.2f}, Discipline: {discipline_day:.2f}")
+    return discipline_day
 def Respect_Calculation():
     global database_analytics_master, problem_solving_rem_label, retention_stk_label, discipline_label
     today = datetime.now().strftime('%Y-%m-%d')
@@ -560,8 +561,11 @@ def calculate_analytics():
     alertness_today = (attentiveness_scored / attentiveness_total * 100) if attentiveness_total > 0 else 0
     alertness = (0.25 * alertness_yesterday) + (0.75 * alertness_today)
     ps_today = calculate_ps_today()  # Calculate PS_today from tasks
-    calculate_discipline()  # Trigger discipline calculation
+    discipline_day = calculate_discipline()  # Trigger discipline calculation
     respect_today = Respect_Calculation()
+    
+    # Calculate final discipline
+    discipline = discipline_day
 
     # Update `PS_hrs` in `FL_analytics_master.csv`
     if today in database_analytics_master['Date'].values:
