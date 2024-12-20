@@ -10,7 +10,6 @@ from datetime import datetime
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from tkcalendar import DateEntry
 import os
-import sys
 from tkinter import simpledialog, messagebox
 from datetime import datetime, timedelta
 from datetime import datetime
@@ -234,7 +233,6 @@ def create_new_FL_analytics_master(default_path, fallback_path):
         database.to_csv(fallback_path, index=False)
         messagebox.showinfo("Success", f"New database created at {fallback_path}!")
 
-print(f"Python executable: {sys.executable}")
 initialize_database()
 
 def load_task_status():
@@ -493,28 +491,43 @@ def calculate_discipline():
     else:
         last_completed_index = None  # No completed subtasks
 
+    # Filter rows up to the last completed subtask
+    if last_completed_index is not None:
+        relevant_tasks = sit_tasks.loc[:last_completed_index]
+    else:
+        relevant_tasks = sit_tasks.iloc[0:0]  # Empty DataFrame if no completed tasks
+
     # Calculate discipline_day as the sum of (scored points / total points)
     discipline_day = 0
     scored_points = 0  # Initialize scored_points
     total_points = 0   # Initialize total_points
-    if not sit_tasks.empty:
+    if not relevant_tasks.empty:
         scored_points = 0
         total_points = 0
-        for _, row in sit_tasks.iterrows():
+        for _, row in relevant_tasks.iterrows():
             scored_points += row['Points'] if 'SliderVal' in row and row['SliderVal'] > 0 else row['Points']
             total_points += row['Points']
         discipline_day = scored_points / total_points
     print("score,total",scored_points,total_points)
     # Convert to percentage
-    discipline_day = discipline_day * 100 if not sit_tasks.empty else 0
+    discipline_day = discipline_day * 100 if not relevant_tasks.empty else 0
+
+    # Fetch yesterday's discipline value from FL_analytics_master
+    today = datetime.now().strftime('%Y-%m-%d')
+    yesterday = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
+    yesterday_discipline = database_analytics_master.loc[database_analytics_master['Date'] == yesterday, 'Discipline']
+    yesterday_discipline = yesterday_discipline.iloc[0] if not yesterday_discipline.empty else 0
+
+    # Calculate final discipline as the average of today's discipline_day and yesterday's discipline
+    discipline = (discipline_day + yesterday_discipline) / 2
+    print("discipline toadya nd yesterday",discipline_day,yesterday_discipline)
 
     # Update `FL_analytics_master`
-    today = datetime.now().strftime('%Y-%m-%d')
     if today in database_analytics_master['Date'].values:
-        database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'] = discipline_day
+        database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'] = discipline
         database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline_day'] = discipline_day
     else:
-        new_row = {'Date': today, 'Discipline': discipline_day, 'Discipline_day': discipline_day}
+        new_row = {'Date': today, 'Discipline': discipline, 'Discipline_day': discipline_day}
         database_analytics_master = pd.concat([database_analytics_master, pd.DataFrame([new_row])], ignore_index=True)
 
     # Save changes to FL_analytics_master.csv
@@ -522,22 +535,23 @@ def calculate_discipline():
 
     # Update discipline label in the GUI
     if 'discipline_label' in globals():
-        discipline_label.config(text=f"Discipline: {discipline_day:.2f}")
+        discipline_label.config(text=f"Discipline: {discipline:.2f}")
     else:
         print("Discipline label not initialized.")
     
-    print(f"Discipline_day: {discipline_day:.2f}, Discipline: {discipline_day:.2f}")
-    return discipline_day
+    print(f"Discipline_day: {discipline_day:.2f}, Discipline: {discipline:.2f}")
 def Respect_Calculation():
     global database_analytics_master, problem_solving_rem_label, retention_stk_label, discipline_label
     today = datetime.now().strftime('%Y-%m-%d')
-    ps_today = database_analytics_master.loc[database_analytics_master['Date'] == today, 'PS_hrs'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'PS_hrs'].empty else 0
+    days_to_check = [today, (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d'),
+                     (datetime.now() - timedelta(days=2)).strftime('%Y-%m-%d')]
+    ps_sum = database_analytics_master.loc[database_analytics_master['Date'].isin(days_to_check), 'PS_hrs'].sum()
     discipline = database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'Discipline'].empty else 0
-    retention_stk = database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'].iloc[0] if not database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'].empty else 0
-    Respect_today= (discipline**(1/3))*(ps_today**(1/3))*(retention_stk**(1/3))
+    retention_stk = database_analytics_master['Reten_Streak'].iloc[-1] if not database_analytics_master.empty else 0
+    Respect_today= (discipline**(1/3))*(ps_sum**(1/3))*(retention_stk**(1/3))
     return Respect_today
 def calculate_analytics():
-    global database_analytics_master, alertness_label, problem_solving_rem_label, retention_stk_label, respect_label
+    global database_analytics_master, alertness_label, problem_solving_rem_label, retention_stk_label
 
     today = datetime.now().strftime('%Y-%m-%d')
     yesterday = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
@@ -560,12 +574,8 @@ def calculate_analytics():
 
     alertness_today = (attentiveness_scored / attentiveness_total * 100) if attentiveness_total > 0 else 0
     alertness = (0.25 * alertness_yesterday) + (0.75 * alertness_today)
-    ps_today = calculate_ps_today()  # Calculate PS_today from tasks
-    discipline_day = calculate_discipline()  # Trigger discipline calculation
-    respect_today = Respect_Calculation()
-    
-    # Calculate final discipline
-    discipline = discipline_day
+    ps_today = calculate_ps_today() # Calculate PS_today from tasks
+    calculate_discipline()  # Trigger discipline calculation
 
     # Update `PS_hrs` in `FL_analytics_master.csv`
     if today in database_analytics_master['Date'].values:
@@ -575,12 +585,13 @@ def calculate_analytics():
         # Increment Reten_Streak if the date is different from the last entry
         last_date = database_analytics_master['Date'].iloc[-1] if not database_analytics_master.empty else None
         if last_date != today:
-            database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'] = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if not database_analytics_master.empty else 1
+            database_analytics_master.loc[database_analytics_master['Date'] == today, 'Reten_Streak'] += 1
     else:
         # Increment Reten_Streak if the date is different from the last entry
-        reten_streak = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if not database_analytics_master.empty else 1
+        reten_streak = database_analytics_master['Reten_Streak'].iloc[-1] + 1 if last_date != today and not database_analytics_master.empty else 1
+        reten_streak = 1 if last_date != today else 0
         new_row = {'Date': today, 'Alertness': alertness, 'PS_hrs': ps_today, 'Happiness': 0,
-                   'Discipline': 0, 'Respect': respect_today, 'Respect_ile': 0, 'Reten_Streak': reten_streak, 'F_ile_day': 0}
+                   'Discipline': 0, 'Respect': 0, 'Respect_ile': 0, 'Reten_Streak': reten_streak, 'F_ile_day': 0}
         database_analytics_master = pd.concat([database_analytics_master, pd.DataFrame([new_row])], ignore_index=True)
 
     database_analytics_master.to_csv("FL_analytics_master.csv", index=False)
@@ -598,12 +609,8 @@ def calculate_analytics():
         retention_stk_label.config(text=f"Retention Stk: {database_analytics_master['Reten_Streak'].iloc[-1]}")
     else:
         print(f"Retention streak label not initialized")
-    if 'respect_label' in globals():
-        respect_label.config(text=f"Respect: {respect_today:.2f}")
-    else:
-        print(f"Respect label not initialized")
     print(database_tasks_daily[['Subtask', 'Completed', 'SliderVal', 'Points']])
-    print(database_analytics_master[['Date', 'Alertness', 'PS_hrs', 'Reten_Streak', 'Discipline', 'Respect']])
+    print(database_analytics_master[['Date', 'Alertness', 'PS_hrs', 'Reten_Streak']])
     print(f"Attentiveness_scored: {attentiveness_scored}, Attentiveness_total: {attentiveness_total}, alertness_today: {alertness_today}")
 def main():
     global root, points_label, scrollable_frame, canvas, alertness_label, tasks, problem_solving_rem_label, retention_stk_label, discipline_label, respect_label
@@ -614,7 +621,6 @@ def main():
     from ttkthemes import ThemedStyle
     style = ThemedStyle(root)
     style.set_theme("adapta")
-    
     style.configure("TButton", background="#007BFF", foreground="black", font=("Montserrat", 12), borderwidth=0)
     style.map("TButton", background=[("active", "#0056b3")])
     style.configure("TLabel", background="#f4f4f4", font=("Montserrat", 12))
@@ -715,7 +721,6 @@ def main():
     btn_frame.pack(pady=10, side="left", padx=10)
     ttk.Button(btn_frame, text="Load Database", command=load_database).pack(side="left", padx=5)
     ttk.Button(btn_frame, text="Calculate Percentile", command=calculate_percentile).pack(side="left", padx=5)
-    ttk.Button(btn_frame, text="Open Database in VS Code", command=open_database_menu).pack(side="left", padx=5)
     analytics_frame = ttk.Frame(paned_window)
     paned_window.add(analytics_frame, weight=0)
     clock_label = ttk.Label(analytics_frame, font=("Montserrat", font_size + 18))
@@ -782,59 +787,5 @@ def calculate_percentile():
     style = ThemedStyle(dialog)
     style.set_theme("adapta")
     ttk.Label(dialog, text=f"Your performance is in the {percentile:.2f}th percentile.", font=("Montserrat", 12)).pack(padx=20, pady=20)
-
-def open_database_menu():
-    global root, database_hrmaster, database_tasks_daily, database_task_master, database_analytics_master
-    
-    menu = tk.Menu(root, tearoff=0)
-    
-    loaded_databases = {
-        "FL_hrmaster.csv": database_hrmaster,
-        "FL_tasks_daily.csv": database_tasks_daily,
-        "FL_task_master.csv": database_task_master,
-        "FL_analytics_master.csv": database_analytics_master
-    }
-    
-    def open_in_vscode(db_name):
-        file_path = ""
-        if db_name == "FL_hrmaster.csv":
-            default_path_hrmaster = os.path.join(os.getcwd(), CSV_FILE_NAME_HRMASTER)
-            fallback_path_hrmaster = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_HRMASTER)
-            if os.path.exists(default_path_hrmaster):
-                file_path = default_path_hrmaster
-            elif os.path.exists(fallback_path_hrmaster):
-                file_path = fallback_path_hrmaster
-        elif db_name == "FL_tasks_daily.csv":
-            default_path_tasks_daily = os.path.join(os.getcwd(), CSV_FILE_NAME_TASKS_DAILY)
-            fallback_path_tasks_daily = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_TASKS_DAILY)
-            if os.path.exists(default_path_tasks_daily):
-                file_path = default_path_tasks_daily
-            elif os.path.exists(fallback_path_tasks_daily):
-                file_path = fallback_path_tasks_daily
-        elif db_name == "FL_task_master.csv":
-            default_path_task_master = os.path.join(os.getcwd(), CSV_FILE_NAME_TASK_MASTER)
-            fallback_path_task_master = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_TASK_MASTER)
-            if os.path.exists(default_path_task_master):
-                file_path = default_path_task_master
-            elif os.path.exists(fallback_path_task_master):
-                file_path = fallback_path_task_master
-        elif db_name == "FL_analytics_master.csv":
-            default_path_analytics_master = os.path.join(os.getcwd(), CSV_FILE_NAME_ANALYTICS_MASTER)
-            fallback_path_analytics_master = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_ANALYTICS_MASTER)
-            if os.path.exists(default_path_analytics_master):
-                file_path = default_path_analytics_master
-            elif os.path.exists(fallback_path_analytics_master):
-                file_path = fallback_path_analytics_master
-        if file_path:
-            os.system(f"code {file_path}")
-        else:
-            messagebox.showerror("Error", f"Could not find the file for {db_name}")
-    
-    for db_name, db_df in loaded_databases.items():
-        if not db_df.empty:
-             menu.add_command(label=db_name, command=lambda name=db_name: open_in_vscode(name))
-    
-    menu.post(root.winfo_pointerx(), root.winfo_pointery())
-
 if __name__ == "__main__":
     main()
