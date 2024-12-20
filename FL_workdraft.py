@@ -338,6 +338,8 @@ def save_task_status():
     database_tasks_daily.to_csv("FL_tasks_daily.csv", index=False)
     print(f"Task status saved to {CSV_FILE_NAME_TASKS_DAILY}")
     calculate_discipline()
+    calculate_total_points()
+    calculate_analytics()
 
 
 def update_task_master():
