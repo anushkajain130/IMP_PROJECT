@@ -1,11 +1,24 @@
 # gui.py
 
+TASK_CLASSES = {
+    "Unspecified": "#C0C0C0",          # Neutral Gray
+    "Yoga and Wellness": "#E63946",    # Deep Pink-Red
+    "Break": "#B0BEC5",                # Blue-Gray
+    "Academics_Selfstudy": "#F4A261",  # Warm Orange
+    "Academic_Classes": "#E76F51",     # Deep Orange-Red
+    "Book Reading": "#9A6AFF",         # Vibrant Purple
+    "Side_Business": "#FFC300",        # Bold Gold-Yellow
+    "Sleep": "#4A90E2",                # Soothing Blue
+    "ExtraActi": "#2E8B57",            # Rich Green
+    "Social": "#FF69B4"                # Vibrant Pink
+}
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
 from ttkthemes import ThemedStyle
 from calculations import calculate_total_points, calculate_analytics, toggle_subtask, update_slider_value, calculate_ps_today, calculate_ps_rem
 from data_manager import initialize_task_manager, load_database
 from datetime import datetime, timedelta
+import pandas as pd
 
 # Initialize global variables
 root = None
@@ -145,19 +158,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-import tkinter as tk
-from tkinter import ttk, messagebox, filedialog
-from ttkthemes import ThemedStyle
-from datetime import datetime, timedelta
-import pandas as pd
-TASK_CLASSES = {
-    "Unspecified": "#C0C0C0",          # Neutral Gray
-    "Yoga and Wellness": "#E63946",    # Deep Pink-Red
-    "Break": "#B0BEC5",                # Blue-Gray
-    "Academics_Selfstudy": "#F4A261",  # Warm Orange
-    "Academic_Classes": "#E76F51",     # Deep Orange-Red
-    "Book Reading": "#9A6AFF",         # Vibrant Purple
-    "Side_Business": "#FFC300",        # Bold Gold-Yellow
-    "Sleep": "#4A90E2",                # Soothing Blue
-    "ExtraActi": "#2E8B57",            # Rich Green
-}
