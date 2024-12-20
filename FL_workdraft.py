@@ -10,6 +10,7 @@ from datetime import datetime
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from tkcalendar import DateEntry
 import os
+import sys
 from tkinter import simpledialog, messagebox
 from datetime import datetime, timedelta
 from datetime import datetime
@@ -233,6 +234,7 @@ def create_new_FL_analytics_master(default_path, fallback_path):
         database.to_csv(fallback_path, index=False)
         messagebox.showinfo("Success", f"New database created at {fallback_path}!")
 
+print(f"Python executable: {sys.executable}")
 initialize_database()
 
 def load_task_status():
