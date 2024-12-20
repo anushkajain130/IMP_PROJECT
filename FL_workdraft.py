@@ -357,45 +357,46 @@ def initialize_task_manager():
     if 'database_tasks_daily' in globals() and not database_tasks_daily.empty:
         for index, row in database_tasks_daily.iterrows():
             task_name = row['Task']
-            subtask_name = row['Subtask']
             points = row['Points']
             completed = row['Completed']
-            slider_val = row['SliderVal'] if 'SliderVal' in row else points
+            slider_val = row['SliderVal'] if 'SliderVal' in row else 0
             class_name = row.get('Class', '')
             ps_value = row.get('PS_var', 0)  # Get stored `PS_var` value
-
-            task_exists = False
-            for task in tasks:
-                if task['task'] == task_name:
-                    task['subtasks'].append({
-                        'subtask': subtask_name,
-                        'points': points,
+            
+            subtask_points = [int(points * 0.5), int(points * 0.3), int(points * 0.2)]
+            
+            task = {
+                'time': f"{row['StartTime']} - {row['Endtime']}",
+                'task': task_name,
+                'points': points,
+                'subtasks': [
+                    {
+                        'subtask': "Start and Sit for 5 mins",
+                        'points': subtask_points[0],
                         'completed': completed,
-                        'slider_val': slider_val,
+                        'slider_val': slider_val if slider_val != 0 else subtask_points[0],
                         'class_name': class_name
-                    })
-                    task_exists = True
-                    break
-
-            if not task_exists:
-                task = {
-                    'time': f"{row['StartTime']} - {row['Endtime']}",
-                    'task': task_name,
-                    'points': 0,
-                    'subtasks': [{
-                        'subtask': subtask_name,
-                        'points': points,
+                    },
+                    {
+                        'subtask': "Complete the task",
+                        'points': subtask_points[1],
                         'completed': completed,
-                        'slider_val': slider_val,
+                        'slider_val': slider_val if slider_val != 0 else subtask_points[1],
                         'class_name': class_name
-                    }],
-                }
-                # Initialize `ps_var` for "Academics_Selfstudy" tasks
-                if class_name == "Academics_Selfstudy":
-                    task['ps_var'] = tk.IntVar(value=int(ps_value)) # Restore stored PS_hrs
-                tasks.append(task)
-        for task in tasks:
-            task['points'] = sum(subtask['points'] for subtask in task['subtasks'])
+                    },
+                    {
+                        'subtask': "Be attentive",
+                        'points': subtask_points[2],
+                        'completed': completed,
+                        'slider_val': slider_val if slider_val != 0 else subtask_points[2],
+                        'class_name': class_name
+                    }
+                ],
+            }
+            # Initialize `ps_var` for "Academics_Selfstudy" tasks
+            if class_name == "Academics_Selfstudy":
+                task['ps_var'] = tk.IntVar(value=int(ps_value)) # Restore stored PS_hrs
+            tasks.append(task)
 
 database_hrmaster = pd.DataFrame(index=range(24))
 def log_task_completion(points):
