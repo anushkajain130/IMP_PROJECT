@@ -160,7 +160,4 @@ TASK_CLASSES = {
     "Side_Business": "#FFC300",        # Bold Gold-Yellow
     "Sleep": "#4A90E2",                # Soothing Blue
     "ExtraActi": "#2E8B57",            # Rich Green
-from FL_V5 import gui
-def main():
-    global tasks, database_hrmaster
-    gui.main(tasks, calculate_total_points, calculate_analytics, toggle_subtask, update_slider_value, save_task_status, load_database, calculate_percentile)
+}
