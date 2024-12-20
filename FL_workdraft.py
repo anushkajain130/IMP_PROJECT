@@ -721,6 +721,7 @@ def main():
     btn_frame.pack(pady=10, side="left", padx=10)
     ttk.Button(btn_frame, text="Load Database", command=load_database).pack(side="left", padx=5)
     ttk.Button(btn_frame, text="Calculate Percentile", command=calculate_percentile).pack(side="left", padx=5)
+    ttk.Button(btn_frame, text="Open Database in VS Code", command=open_database_menu).pack(side="left", padx=5)
     analytics_frame = ttk.Frame(paned_window)
     paned_window.add(analytics_frame, weight=0)
     clock_label = ttk.Label(analytics_frame, font=("Montserrat", font_size + 18))
@@ -787,5 +788,59 @@ def calculate_percentile():
     style = ThemedStyle(dialog)
     style.set_theme("adapta")
     ttk.Label(dialog, text=f"Your performance is in the {percentile:.2f}th percentile.", font=("Montserrat", 12)).pack(padx=20, pady=20)
+
+def open_database_menu():
+    global root, database_hrmaster, database_tasks_daily, database_task_master, database_analytics_master
+    
+    menu = tk.Menu(root, tearoff=0)
+    
+    loaded_databases = {
+        "FL_hrmaster.csv": database_hrmaster,
+        "FL_tasks_daily.csv": database_tasks_daily,
+        "FL_task_master.csv": database_task_master,
+        "FL_analytics_master.csv": database_analytics_master
+    }
+    
+    def open_in_vscode(db_name):
+        file_path = ""
+        if db_name == "FL_hrmaster.csv":
+            default_path_hrmaster = os.path.join(os.getcwd(), CSV_FILE_NAME_HRMASTER)
+            fallback_path_hrmaster = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_HRMASTER)
+            if os.path.exists(default_path_hrmaster):
+                file_path = default_path_hrmaster
+            elif os.path.exists(fallback_path_hrmaster):
+                file_path = fallback_path_hrmaster
+        elif db_name == "FL_tasks_daily.csv":
+            default_path_tasks_daily = os.path.join(os.getcwd(), CSV_FILE_NAME_TASKS_DAILY)
+            fallback_path_tasks_daily = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_TASKS_DAILY)
+            if os.path.exists(default_path_tasks_daily):
+                file_path = default_path_tasks_daily
+            elif os.path.exists(fallback_path_tasks_daily):
+                file_path = fallback_path_tasks_daily
+        elif db_name == "FL_task_master.csv":
+            default_path_task_master = os.path.join(os.getcwd(), CSV_FILE_NAME_TASK_MASTER)
+            fallback_path_task_master = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_TASK_MASTER)
+            if os.path.exists(default_path_task_master):
+                file_path = default_path_task_master
+            elif os.path.exists(fallback_path_task_master):
+                file_path = fallback_path_task_master
+        elif db_name == "FL_analytics_master.csv":
+            default_path_analytics_master = os.path.join(os.getcwd(), CSV_FILE_NAME_ANALYTICS_MASTER)
+            fallback_path_analytics_master = os.path.join(FALLBACK_FOLDER, CSV_FILE_NAME_ANALYTICS_MASTER)
+            if os.path.exists(default_path_analytics_master):
+                file_path = default_path_analytics_master
+            elif os.path.exists(fallback_path_analytics_master):
+                file_path = fallback_path_analytics_master
+        if file_path:
+            os.system(f"code {file_path}")
+        else:
+            messagebox.showerror("Error", f"Could not find the file for {db_name}")
+    
+    for db_name, db_df in loaded_databases.items():
+        if not db_df.empty:
+             menu.add_command(label=db_name, command=lambda name=db_name: open_in_vscode(name))
+    
+    menu.post(root.winfo_pointerx(), root.winfo_pointery())
+
 if __name__ == "__main__":
     main()
