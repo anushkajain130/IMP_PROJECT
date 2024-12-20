@@ -190,7 +190,7 @@ def create_new_FL_hrmaster(default_path, fallback_path):
 
 def create_new_FL_tasks_daily(default_path, fallback_path):
     # Create a DataFrame with columns for all dates in the year
-    database = pd.DataFrame(columns=['Date','Task','StartTime', 'Endtime', 'Points', 'Completed', 'Class', 'SliderVal', 'SubClass', 'SubClass2', 'Start and Sit for 5 mins', 'Complete the task', 'Be attentive', 'PS_var'])
+    database = pd.DataFrame(columns=['Date','Task','StartTime', 'Endtime', 'Points', 'Completed', 'Class', 'SliderVal', 'SubClass', 'SubClass2', 'PS_var'])
 
     # Try saving to the default location
     try:
