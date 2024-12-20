@@ -464,6 +464,7 @@ def toggle_subtask(task_index, subtask_index, slider_var=None, slider_label=None
     
     # Recalculate analytics or total points if needed
     calculate_analytics()
+    calculate_total_points()
 
 def update_slider_value(value, task_index, subtask_index):
     tasks[task_index]['subtasks'][subtask_index]['slider_val'] = int(float(value))
@@ -745,8 +746,8 @@ def main():
         root.after(1000, update_clock)
     update_clock()
     calculate_analytics()
-    calculate_total_points()
     root.bind("<Control-plus>", lambda event: update_font_size(2))
+    calculate_total_points()
     root.bind("<Control-equal>", lambda event: update_font_size(2))
     root.bind("<Control-minus>", lambda event: update_font_size(-2))
     root.mainloop()
