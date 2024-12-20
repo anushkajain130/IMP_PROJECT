@@ -463,7 +463,6 @@ def toggle_subtask(task_index, subtask_index, slider_var=None, slider_label=None
     save_task_status()
     
     # Recalculate analytics or total points if needed
-    calculate_total_points()
     calculate_analytics()
 
 def update_slider_value(value, task_index, subtask_index):
@@ -745,8 +744,8 @@ def main():
         clock_label.config(text=f"{minutes:02}:{seconds:02}")
         root.after(1000, update_clock)
     update_clock()
-    calculate_total_points()
     calculate_analytics()
+    calculate_total_points()
     root.bind("<Control-plus>", lambda event: update_font_size(2))
     root.bind("<Control-equal>", lambda event: update_font_size(2))
     root.bind("<Control-minus>", lambda event: update_font_size(-2))
