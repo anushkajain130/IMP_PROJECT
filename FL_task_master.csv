@@ -1,0 +1,424 @@
+Date,Task,StartTime,Endtime,Points,Completed,Class,SliderVal,SubClass,SubClass2,Start_and_Sit_for_5_mins,Complete_the_task,Be_attentive,PS_var
+2024-12-26,Feynlist Deep Dive,11:30,14:00,60,True,Project,10,FeynList,,True,True,True,0
+2024-12-26,Attention Practice 1,14:00,14:07,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2024-12-26,Book Reading,14:07,14:52,20,True,Book_Reading,3,Books,,True,True,True,0
+2024-12-26,LinkedIn: Strategic Networking,15:00,16:00,30,False,Side_Business,4,LinkedIn,,True,False,True,0
+2024-12-26,Lunch: Nourishment & Recharge,16:00,16:30,10,True,Break,1,, ,True,True,True,0
+2024-12-26,Differential Equations: Advanced Differential Practice,16:30,17:15,40,False,Academics_Selfstudy,0,Math,,False,False,False,0
+2024-12-26,Attention Practice 2,17:15,17:22,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2024-12-26,Feynlist Implementation,17:30,18:30,30,True,Project,3,FeynList,,True,True,True,0
+2024-12-27,Albedo's punishment,08:00,12:00,110,True,Social,15,, ,True,True,True,0
+2024-12-27,Attention Practice 1,12:00,12:07,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2024-12-27,Book Reading,12:30,15:30,70,True,Book_Reading,9,Books,,True,True,True,0
+2024-12-29,Avoiding bedrest,10:00,11:30,40,True,Yoga_and_Wellness,8,, ,True,True,True,0
+2024-12-29,Breakfast,11:30,12:00,0,True,Break,0,, ,True,True,True,0
+2024-12-29,FeynList Fix FLxCouncil,12:00,14:10,70,True,Project,10,FeynList,FLxCouncil,True,True,True,0
+2024-12-29,Attention Practice 1,14:10,14:17,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2024-12-29,FeynList Add image,15:00,18:20,50,True,Project,8,FeynList,,True,True,True,0
+2024-12-29,Bonus Task for not using Phone throughout,18:20,18:27,30,True,Yoga_and_Wellness,5,, ,True,True,True,0
+2024-12-29,Read Precase,18:27,18:47,20,True,ExtraActi,4,, ,True,True,True,0
+2024-12-29,Differential,19:30,20:00,40,False,Academics_Selfstudy,5,Math,,False,False,False,0
+2024-12-30,schedule the day,13:50,14:05,10,True,Unspecified,1,, ,True,True,True,0
+2024-12-30,differential,14:05,14:35,100,True,Academics_Selfstudy,16,Math,,True,True,True,.5
+2024-12-30,Attention Practice 1,14:35,14:42,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2024-12-30,book reading,14:42,15:52,20,True,Book_Reading,2,Books,,True,True,True,0
+2024-12-30,lunch,15:52,16:22,0,True,Break,0,, ,True,True,True,0
+2024-12-30,alarm turned off by family,16:22,20:30,0,True,Deviated,0,D_by_alarm_fail_midday,,True,True,True,0
+2024-12-30,devise linkedin strategy,16:22,16:52,40,False,Side_Business,5,LinkedIn,,False,False,False,0
+2024-12-30,read MCM,16:52,17:22,60,False,Academics_Selfstudy,8,, ,False,False,False,0
+2024-12-30,linkedin strategy,17:22,18:02,60,False,Side_Business,8,LinkedIn,,False,False,False,0
+2024-12-30,Feynlist Fix Analytics parameters,18:02,20:02,100,True,Project,14,FeynList,,True,True,True,0
+2-12-30,Look for sisters watch,20:30,20:50,0,True,Unspecified,0,, ,True,True,True,0
+2024-12-30,Complete Orders,21:00,21:50,0,True,Unspecified,0,, ,True,True,True,0
+2024-12-31,introduce class deviated,08:00,08:30,20,True,Project,2,FeynList,,True,True,True,0
+2024-12-31,Daily schedule gen,08:30,09:00,10,True,Unspecified,1,, ,True,True,True,0
+2024-12-31,breakfast,09:00,09:15,10,True,Break,1,, ,True,True,True,0
+2024-12-31,Deviated_by_indiscipline,09:15,12:15,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2024-12-31,book reading,12:15,13:35,60,True,Book_Reading,2,Books,,True,True,True,0
+2024-12-31,differential practice,13:35,13:50,130,True,Academics_Selfstudy,21,Math,,True,True,True,.25
+2024-12-31,devise linkedin strategy,13:50,14:50,25,True,Side_Business,4,LinkedIn,,True,True,True,0
+2024-12-31,differential practice 1,14:50,15:05,15,True,Academics_Selfstudy,2,Math,,True,True,True,.25
+2024-12-31,mcm study,15:05,15:25,40,True,Academics_Selfstudy,5,, ,True,True,True,0
+2024-12-31,lunch,15:25,15:55,0,True,Break,0,, ,True,True,True,0
+2024-12-31,book reading,15:55,16:35,20,True,Book_Reading,2,Books,,True,True,True,0
+2024-12-31,Feynlist Fix Analytics parameters,16:35,17:35,40,False,Project,0,FeynList,,True,False,True,0
+2024-12-31,Deviated_by_exhaustion,16:55,21:35,0,True,Deviated,0,D_by_unplanned_sleep_exhausted,,True,True,True,0
+2024-12-31,differential practice 2,17:35,17:50,15,False,Academics_Selfstudy,2,Math,,False,False,False,0
+2024-12-31,LinkedIn Strategy,17:50,18:50,60,False,Side_Business,8,LinkedIn,,False,False,False,0
+2024-12-31,differential practice 4,18:50,19:00,10,False,Academics_Selfstudy,1,Math,,False,False,False,0
+2025-01-01,Made Affirmations Feynlist,07:00,07:15,100,True,Project,14,FeynList,,True,True,True,0
+2025-01-01,breakfast,07:15,07:45,0,True,Break,0,, ,True,True,True,0
+2025-01-01,Letter Pavanadrika 1,07:45,08:05,15,True,Social,2,, ,True,True,True,0
+2025-01-01,daily schedule gen,08:05,08:35,15,True,Unspecified,2,, ,True,True,True,0
+2025-01-01,cleaning tasks master csv,08:35,08:55,15,True,Project,2,FeynList,,True,True,True,0
+2025-01-01,reviewing tasks master analytics,08:55,09:40,20,True,Project,2,FeynList,,True,True,True,0
+2025-01-01,Social Task,09:40,09:48,10,True,Social,1,, ,True,True,True,0
+2025-01-01,Book reading,09:48,10:18,20,True,Book_Reading,2,Books,,True,True,True,0
+2025-01-01,break,10:18,11:18,0,True,Break,0,, ,True,True,True,0
+2025-01-01,Deviated by phone urge,11:18,13:18,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-01-01,MCM,11:18,11:48,70,False,Academics_Selfstudy,9,, ,False,False,False,0
+2025-01-01,Differential 1,11:48,12:03,10,False,Academics_Selfstudy,1,Math,,False,False,False,0
+2025-01-01,Implement_Feynlist_affirmations,12:03,12:43,50,False,Project,7,FeynList,,False,False,False,0
+2025-01-01,Differential 2,12:43,12:58,10,False,Academics_Selfstudy,1,Math,,False,False,False,0
+2025-01-01,LinkedIn strategy,12:58,13:38,50,False,Side_Business,7,LinkedIn,,False,False,False,0
+2025-01-01,Deviated by sadness of inactivity,13:18,15:18,0,True,Deviated,0,DE_by_sadness_of_inactivity,,True,True,True,0
+2025-01-01,Consult_insights,13:38,14:08,25,False,Side_Business,3,LinkedIn,,False,False,False,0
+2025-01-01,Differential 3,14:08,14:23,10,False,Academics_Selfstudy,1,Math,,False,False,False,0
+2025-01-01,plan_timeline_jan,14:23,15:23,100,False,Unspecified,14,, ,False,False,False,0
+2025-01-01,Deviated by fear of failure confrontation,15:18,17:18,0,True,Deviated,0,DE_by_fear_of_failure_confrontation,,True,True,True,0
+2025-01-01,LinkedIn strategy,15:23,15:58,60,False,Side_Business,8,LinkedIn,,False,False,False,0
+2025-01-01,Plan Pavan's email,15:58,16:38,40,False,Social,5,, ,False,False,False,0
+2025-01-01,Text Adrika,16:38,17:18,35,False,Social,4,, ,False,False,False,0
+2025-01-02,Deviated by fear of failure confrontation,08:00,11:00,0,True,Deviated,0,DE_by_fear_of_failure_confrontation,,True,True,True,0
+2025-01-02,breakfast,11:30,12:00,0,True,Break,0,, ,True,True,True,0
+2025-01-02,Legal Research,12:00,13:55,50,True,ExtraActi,7,Bharti Axa,,True,True,True,0
+2025-01-02,Legal Meet lawyer,13:55,15:00,70,True,ExtraActi,9,Bharti Axa,,True,True,True,0
+2025-01-02,Shopping with mom,15:00,17:00,40,True,Social,5,, ,True,True,True,0
+2025-01-02,Deviated by meaningless indiscipline,17:00,19:30,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-01-03,Revived By Purify,03:00,03:15,150,True,revived,21,R_Phone_lock,,True,True,True,0.0
+2025-01-03,Breakfast,07:15,07:30,10,True,Break,1,, ,True,True,True,0.0
+2025-01-03,Introspection And Getting Back On Track From Deviated,07:30,08:30,100,True,Yoga_and_Wellness,14,, ,True,True,True,0.0
+2025-01-03,Fixing Flxcouncil To Stop Deviations,08:30,10:40,70,True,Project,9,FeynList,,True,True,True,0.0
+2025-01-03,Daily Task List Gen,10:40,11:00,10,True,Unspecified,1,, ,True,True,True,0.0
+2025-01-03,Snacks,11:00,11:20,0,True,Break,0,, ,True,True,True,0.0
+2025-01-03,Attention Practice 1,11:23,11:30,10,True,Yoga_and_Wellness,1,, ,True,True,True,0.0
+2025-01-03,Differential 1,11:30,11:45,30,True,Academics_Selfstudy,4,Math,,True,True,True,0.25
+2025-01-03,MCM,11:45,12:00,35,True,Academics_Selfstudy,4,, ,True,True,True,0.25
+2025-01-03,Fix Analytics Parameter,12:00,13:35,100,True,Project,24,FeynList,,True,True,True,0.0
+2025-01-03,LinkedIn Strategy,13:35,13:55,60,True,Side_Business,8,LinkedIn,,True,True,True,0.0
+2025-01-03,Attention Practice 2,14:00,14:07,10,True,Yoga_and_Wellness,1,, ,True,True,True,0.0
+2025-01-03,Remake CV 1,14:07,14:37,40,True,Side_Business,6,, ,True,True,True,0.0
+2025-01-03,Hair Care,14:37,15:07,15,True,ExtraActi,2,, ,True,True,True,0.0
+2025-01-03,Fix Analytics Parameter,15:07,15:47,60,True,Project,24,FeynList,,True,True,True,0.0
+2025-01-03,Bath,15:47,16:07,0,True,Break,0,, ,True,True,True,0.0
+2025-01-03,Lunch,16:07,16:45,0,True,Break,0,, ,True,True,True,0.0
+2025-01-03,Fix Analytics Parameter,16:45,18:25,120,True,Project,24,FeynList,,True,True,True,0.0
+2025-01-08,Revived By Sleeping Posture,06:50,07:20,50,True,revived,10,R_Sleeping_posture,,True,True,True,0
+2025-01-08,Breakfast,07:30,07:40,10,True,Break,0,, ,True,True,True,0
+2025-01-08,Class,08:00,10:00,80,True,Academic_Classes,4,NTM,,True,True,True,0
+2025-01-08,Class,10:00,11:00,30,True,Academic_Classes,4,MCM,,True,True,True,0
+2025-01-08,Strat Week,11:00,11:20,100,True,Unspecified,14,, ,True,True,True,0
+2025-01-08,Daily Task List Gen,11:20,11:40,10,True,Unspecified,1,, ,True,True,True,0
+2025-01-08,Strat Book Acquisition,11:40,12:00,150,True,Academics_Selfstudy,21,, ,True,True,True,0
+2025-01-08,Class Consumer Happiness,12:00,13:00,30,True,Academic_Classes,4,Consumer,,True,True,True,0
+2025-01-08,Lunch,13:10,13:40,10,True,Break,1,, ,True,True,True,0
+2025-01-08,ID Scan,13:40,13:45,20,True,Unspecified,2,, ,True,True,True,0
+2025-01-08,Differential 1,13:45,14:00,60,True,Academics_Selfstudy,8,Math,,True,True,True,0.25
+2025-01-08,Lab,14:00,14:40,80,True,Academic_Classes,13,Lab,,True,True,True,0
+2025-01-08,Impli Book Acquisition,14:40,15:30,150,True,Academics_Selfstudy,21,, ,True,True,True,0
+2025-01-08,Differential 2,15:30,15:45,10,True,Academics_Selfstudy,1,Math,,True,True,True,0
+2025-01-08,Book Reading,15:45,16:55,20,True,Book_Reading,2,Books,,True,True,True,0
+2025-01-08,Snacks,17:15,17:50,0,True,Break,0,, ,True,True,True,0
+2025-01-08,Deviated by unplanned timeblock,17:45,19:15,0,True,Deviated,0,D_by_lack_time_awareness,,True,True,True,0
+2025-01-08,Attention Practice 1,17:50,18:05,20,True,Yoga_and_Wellness,2,, ,True,True,True,0
+2025-01-08,Dinner,19:15,19:50,10,True,Break,1,, ,True,True,True,0
+2025-01-08,Attention Practice 2,19:50,19:57,10,True,Yoga_and_Wellness,1,, ,True,True,True,0
+2025-01-08,Differential 3,19:57,20:12,10,True,Academics_Selfstudy,1,Math,,True,True,True,0
+2025-01-08,Class Reviews,20:12,21:00,150,True,Academics_Selfstudy,21,Math,,True,True,True,0
+2025-01-08,DC meet,21:00,22:30,0,True,Social,0,DC, ,True,True,True,0
+2025-01-08,LinkedIn Strat,22:00,22:30,100,False,Side_Business,14,LinkedIn,,False,False,False,0
+2025-01-08,Meet With Prabal,22:30,00:00,0,True,Side_Business,0,, ,True,True,True,0
+2025-01-09,Sleep,00:00,07:00,0,True,Sleep,0,, ,True,True,True,0
+2025-01-09,Sleep,16:55,17:15,0,True,Sleep,0,, ,True,True,True,0
+2025-01-09,Revived By Sleeping Posture,07:30,07:50,70,True,revived,9,R_Sleeping_posture,,True,True,True,0
+2025-01-09,Breakfast,07:50,08:00,10,True,Break,1,, ,True,True,True,0
+2025-01-09,Class,08:00,09:00,30,True,Academic_Classes,4,AppThermo,,True,True,True,0
+2025-01-09,Class,09:00,10:00,30,True,Academic_Classes,4,MCM,,True,True,True,0
+2025-01-09,Impli Book Acquisition,11:00,11:30,100,True,Academics_Selfstudy,14,, ,True,True,True,0
+2025-01-09,Meet With Prabal Class,11:30,12:00,10,True,Social,1,, ,True,True,True,0
+2025-01-09,Class,12:00,13:00,30,True,Academic_Classes,4,SOH,,True,True,True,0
+2025-01-09,Lunch,13:00,13:30,10,True,Break,1,, ,True,True,True,0
+2025-01-09,Present Feynlist To Nabarup Class,13:30,13:50,10,True,Social,1,nabarup,,True,True,True,0
+2025-01-09,Lab,14:00,17:00,80,True,Academic_Classes,11,Lab,,True,True,True,0
+2025-01-09,Snacks,17:00,17:30,0,True,Break,0,, ,True,True,True,0
+2025-01-09,Deviated by unplanned FL,17:30,20:45,0,True,Deviated,0,D_by_unplanned_FL,,True,True,True,0
+2025-01-09,Dinner,20:45,21:10,10,True,Break,1,, ,True,True,True,0
+2025-01-09,Deviated by unplanned FL,21:10,22:30,0,True,Deviated,0,D_by_unplanned_FL,,True,True,True,0
+2025-01-10,Sleep,23:00,07:50,0,True,Sleep,0,, ,True,True,True,0
+2025-01-10,Revived By Sleeping Posture,08:00,08:30,50,True,revived,7,R_Sleeping_posture,,True,True,True,0
+2025-01-10,Breakfast,08:30,08:45,10,True,Break,1,, ,True,True,True,0
+2025-01-10,SOH Class,09:00,11:00,80,True,Academic_Classes,11,SOH,,True,True,True,0
+2025-01-10,MCM Class,11:00,13:00,30,True,Academic_Classes,4,MCM,,True,True,True,0
+2025-01-10,Lunch,13:00,13:30,10,True,Break,1,, ,True,True,True,0
+2025-01-10,Dissipated Due To Day 0 On Insta,13:30,17:00,0,True,Deviated,0,D_by_unplanned_FL,Insta,True,True,True,0
+2025-01-10,Snacks,17:00,17:30,0,True,Break,0,, ,True,True,True,0
+2025-01-10,Dissipated Due To Day 0 On Insta,17:30,19:20,0,True,Deviated,0,D_by_unplanned_FL,Insta,True,True,True,0
+2025-01-10,Dinner,19:20,19:50,10,True,Break,1,, ,True,True,True,0
+2025-01-10,Dissipated Due To Day 0 On Insta,19:50,23:30,0,True,Deviated,0,D_by_unplanned_FL,Insta,True,True,True,0
+2025-01-10,Talks With Nabarup,23:30,02:00,0,True,Social,0,nabarup, ,True,True,True,0
+2025-01-11,Sleep,02:00,08:00,0,True,Sleep,0,, ,True,True,True,0
+2025-01-11,Deviated By Alarm Fail Startday,08:00,10:35,0,True,Deviated,0,D_by_alarm_fail_startday,,True,True,True,0
+2025-01-11,Lock Phone For 4 Hrs,10:35,14:35,20,True,revived,2,R_Phone_lock,,True,True,True,0
+2025-01-11,Book Reading,10:52,11:22,40,True,Book_Reading,5,Books,,True,True,True,0
+2025-01-11,MCM Self Study,11:22,11:52,0,True,Academics_Selfstudy,0,MCM,,True,True,True,0
+2025-01-11,App Thermo Self Study,11:52,12:22,0,True,Academics_Selfstudy,0,AppThermo,,True,True,True,0
+2025-01-11,Lunch,12:22,12:57,10,True,Break,1,, ,True,True,True,0
+2025-01-11,Room Chores,12:57,14:05,20,True,ExtraActi,2,, ,True,True,True,0
+2025-01-11,Differential 1,14:20,14:35,50,True,Academics_Selfstudy,7,Math,,True,True,True,0
+2025-01-11,Deviated By Meaningless Indiscipline,14:35,17:15,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-01-11,App Thermo Self Study,14:35,15:05,160,False,Academics_Selfstudy,0,AppThermo,,False,False,False,0
+2-01-11,Sort Clothes,15:05,15:45,40,False,ExtraActi,0,, ,False,False,False,0
+2025-01-11,Book Reading,16:15,16:45,40,False,Book_Reading,5,Books,,False,False,False,0
+2025-01-11,Differential 2,16:45,17:00,50,False,Academics_Selfstudy,7,Math,,False,False,False,0
+2025-01-11,Snacks,17:30,18:00,0,True,Break,0,, ,True,True,True,0
+2025-01-11,Differential 3,18:00,18:30,50,False,Academics_Selfstudy,7,Math,,False,False,False,.5
+2025-01-11,Bath,18:55,19:12,30,True,Unspecified,0,, ,True,True,True,0
+2025-01-11,PWC Quiz,19:30,20:00,15,True,ExtraActi,2,compe,,True,True,True,0
+2025-01-11,Talks With Prabal,20:00,22:00,0,True,Social,0,prabal, ,True,True,True,0
+2025-01-11,Talks With Nabarup,22:00,23:30,0,True,Social,0,nabarup, ,True,True,True,0
+2O25-01-11,DC Party,23:30,03:00,0,True,Social,0,DC,drunk,True,True,True,0
+2025-01-12,Sleep,03:00,12:00,0,True,Sleep,0,, ,True,True,True,0
+2025-01-12,Deviated By Hangover,12:00,17:00,0,True,Deviated,0,D_by_Tamas_overload,,True,True,True,0
+2025-01-12,Snacks,17:00,17:30,0,True,Break,0,, ,True,True,True,0
+2025-01-12,Introspection,17:30,18:30,0,True,Yoga_and_Wellness,0,, ,True,True,True,0
+2025-01-12,Haircut,18:50,19:20,0,True,ExtraActi,0,, ,True,True,True,0
+2025-01-12,Dinner,19:20,19:50,10,True,Break,1,, ,True,True,True,0
+2025-01-12,Bath,19:50,20:20,0,True,Unspecified,0,, ,True,True,True,0
+2025-01-12,Cases,20:00,00:00,0,True,Academics_Selfstudy,0,Math,,True,True,True,0
+2025-01-12,Youtube Lifelessons,20:20,21:50,0,True,Project,0,Youtube,,True,True,True,0
+2025-01-12,Talks With Nabarup,21:50,22:20,0,True,Social,0,nabarup,,True,True,True,0
+2025-01-12,Talks With Prabal,22:20,23:50,0,True,Social,0,prabal,,True,True,True,0
+2025-01-12,Talks With Nabarup,23:50,00:50,0,True,Social,0,nabarup,,True,True,True,0
+2025-01-13,Sleep,00:50,07:30,0,True,Sleep,0,, ,True,True,True,0
+2025-01-13,Deviated By Phone Urge,07:30,08:15,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-01-13,Breakfast,08:15,08:35,10,True,Break,1,, ,True,True,True,0
+2025-01-13,Deviated By Phone Urge,08:35,09:25,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-01-13,Academic Self Study,09:35,09:45,0,True,Academics_Selfstudy,0,Unspecified,,True,True,True,0
+2025-01-14,Revived By Sleeping Posture,06:50,07:10,50,True,revived,7,R_Sleeping_posture,,True,True,True,0
+2025-01-14,Yoga,07:30,08:00,0,True,Yoga_and_Wellness,0,, ,True,True,True,0
+2025-01-14,Yoga Class,08:00,10:00,80,True,Academic_Classes,11,Yoga,,True,True,True,0
+2025-01-14,Appthermo Class,10:00,11:00,30,True,Academic_Classes,4,AppThermo,,True,True,True,0
+2025-01-14,Deviated By Unplanned FL,11:30,13:00,0,True,Deviated,0,D_by_unplanned_FL,,True,True,True,0
+2025-01-14,Lunch,13:00,13:30,10,True,Break,1,, ,True,True,True,0
+2025-01-14,Talks With Marketing Guy,13:30,14:30,0,True,Social,0,, ,True,True,True,0
+2025-01-14,Talks With Prabal,14:30,16:40,0,True,Social,0,, ,True,True,True,0
+2025-01-14,Snacks,16:40,17:10,0,True,Break,0,, ,True,True,True,0
+2025-01-14,Talks With Sujay,17:10,17:45,0,True,Social,0,, ,True,True,True,0
+2025-01-14,Talks With Meta AI,17:45,18:05,0,True,Social,0,, ,True,True,True,0
+2025-01-14,Daily Tasklist Gen,18:05,18:17,10,True,Unspecified,1,, ,True,True,True,0
+2025-01-14,Differential 1,18:17,18:35,60,True,Academics_Selfstudy,8,Math,,True,True,True,0
+2025-01-14,Gym,18:40,19:00,0,True,ExtraActi,0,, ,True,True,True,0
+2025-01-14,Dinner,19:00,19:20,10,True,Break,1,, ,True,True,True,0
+2025-01-14,Compile Loreal,19:20,20:20,0,False,Project,0,Loreal,,False,False,False,0
+2025-01-14,SBI Payment Check,20:20,20:40,0,False,Unspecified,0,, ,False,False,False,0
+2025-01-14,AppThermo Self Study,20:40,21:10,0,False,Academics_Selfstudy,0,AppThermo,,False,False,False,0
+2025-01-14,Attention Practice 1,21:10,21:17,20,False,Yoga_and_Wellness,2,, ,False,False,False,0
+2025-01-14,Compile Loreal,21:17,21:30,0,False,Project,0,Loreal,,False,False,False,0
+2025-01-14,Cases With Pabal,21:30,00:00,0,True,Unspecified,0,, ,True,True,True,0
+2025-01-15,Dinner,19:00,19:30,10,True,Break,1,, ,True,True,True,0
+2025-01-15,Quiz And Loreal Tought,19:30,00:00,0,True,Project,0,Loreal,,True,True,True,0
+2025-01-20,Deviated By Phone Urge,00:30,01:00,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-01-20,Texts With Bhumika,01:00,02:00,0,True,Social,0,, ,True,True,True,0
+2025-01-20,Deviated By Phone Urge,02:00,03:30,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-01-20,Sleep,03:30,07:30,0,True,Sleep,0,, ,True,True,True,0
+2025-01-20,Breakfast,07:30,08:00,10,True,Break,1,, ,True,True,True,0
+2025-01-20,Daily Task List Gen,08:00,08:15,10,True,Unspecified,1,, ,True,True,True,0
+2025-01-20,Lab Work,08:15,09:20,30,True,Academic_Classes,4,Lab,,True,True,True,0
+2025-01-20,Differential 1,09:20,09:35,15,False,Academics_Selfstudy,2,Math,,False,False,False,0
+2025-01-20,Class,10:00,13:00,90,True,Academic_Classes,12,Unspecified,,True,True,True,0
+2025-01-20,Lunch,13:10,13:30,10,True,Break,1,, ,True,True,True,0
+2025-01-20,Lab AppThermo,14:00,17:00,80,True,Academic_Classes,11,AppThermo,,True,True,True,0
+2025-01-20,Snacks,17:10,17:35,0,True,Break,0,, ,True,True,True,0
+2025-01-20,Differential 2,17:35,17:50,15,False,Academics_Selfstudy,2,Math,,False,False,False,0
+2025-01-20,Nap,17:50,18:00,10,False,Sleep,0,, ,False,False,False,0
+2025-01-20,Differential 3,18:00,18:15,15,False,Academics_Selfstudy,2,Math,,False,False,False,0
+2025-01-20,Attention Practice 1,18:15,18:24,20,False,Yoga_and_Wellness,2,, ,False,False,False,0
+2025-01-20,Loreal,18:24,19:04,40,False,Project,5,Loreal,,False,False,False,0
+2025-01-20,AppThermo,19:04,19:34,30,False,Academics_Selfstudy,4,AppThermo,,False,False,False,0
+2025-01-20,Loreal,19:34,20:14,40,False,Project,5,Loreal,,False,False,False,0
+2025-01-20,MCM Missed Self,20:14,20:54,40,False,Academics_Selfstudy,5,MCM,,False,False,False,0
+2025-01-20,Dinner,20:30,20:54,10,True,Break,1,, ,True,True,True,0
+2025-01-20,Nap,20:54,21:04,10,True,Sleep,0,, ,True,True,True,0
+2025-01-20,Loreal,21:00,22:00,60,True,Project,8,Loreal,,True,True,True,0
+2025-01-20,Differential 4,21:04,21:19,15,False,Academics_Selfstudy,2,Math,,False,False,False,0
+2025-01-20,Loreal,21:19,21:59,40,False,Project,5,Loreal,,False,False,False,0
+2025-01-20,Loreal Meet With Team,22:00,00:00,0,True,Social,0,Loreal,,True,True,True,0
+2025-01-20,Talks With Nabarup,23:00,00:30,0,True,Social,0,, ,True,True,True,0
+2025-01-21,Revived By Sleeping Posture,07:05,07:20,50,True,revived,7,R_Sleeping_posture,,True,True,True,0
+2025-01-21,Yoga,07:30,08:00,0,True,Yoga_and_Wellness,0,, ,True,True,True,0
+2025-01-21,Breakfast,08:00,08:15,10,True,Break,1,, ,True,True,True,0
+2025-01-21,AcademicClasses Yoga,08:20,10:00,80,True,Academic_Classes,11,Yoga,,True,True,True,0
+2025-01-21,App Thermo,10:00,12:00,80,True,Academic_Classes,11,AppThermo,,True,True,True,0
+2025-01-21,Lunch,12:00,12:30,10,True,Break,1,, ,True,True,True,0
+2025-01-21,Talks With Sujay And People,12:30,13:40,0,True,Social,0,, ,True,True,True,0
+2025-01-21,Deviated By Unplanned FL,13:40,16:40,0,True,Deviated,0,D_by_unplanned_FL,,True,True,True,0
+2025-01-21,Snacks,16:40,17:10,0,True,Break,0,, ,True,True,True,0
+2025-01-21,Deviated By Unplanned FL,17:10,17:50,0,True,Deviated,0,D_by_unplanned_FL,,True,True,True,0
+2025-01-21,Daily Tasklist Gen,17:50,18:10,10,True,Unspecified,1,, ,True,True,True,0
+2025-01-21,Differential 1,18:10,18:25,50,False,Academics_Selfstudy,7,Math,,False,False,False,0
+2025-01-21,Talks With Prakhar,18:30,20:30,0,False,Social,0,, ,False,False,False,0
+2025-01-21,Dinner,20:30,21:00,10,False,Break,1,, ,False,False,False,0
+2025-01-21,Loreal Work,21:00,00:00,0,False,Project,0,Loreal,,False,False,False,0
+2025-01-22,Revive By Posture,04:30,07:15,50,False,revived,7,R_Sleeping_posture,,False,False,False,0
+2025-01-22,Breakfast,07:30,08:00,10,False,Break,1,, ,False,False,False,0
+2025-01-22,NTM,08:00,10:00,80,False,Academic_Classes,11,NTM,,False,False,False,0
+2025-01-22,MCM,10:00,11:00,30,False,Academic_Classes,4,MCM,,False,False,False,0
+2025-01-22,Loreal,11:00,11:30,30,False,Project,4,Loreal,,False,False,False,0
+2025-01-22,Prakhar,11:30,12:00,0,False,Social,0,, ,False,False,False,0
+2025-01-22,Happiness,12:00,13:00,30,False,Academic_Classes,4,Consumer,,False,False,False,0
+2025-01-22,Lunch,13:00,13:15,10,False,Break,1,, ,False,False,False,0
+2025-01-22,Lab Work,13:15,14:00,30,False,Academic_Classes,4,Lab,,False,False,False,0
+2025-01-22,Lab,14:00,17:00,80,False,Academic_Classes,11,Lab,,False,False,False,0
+2025-01-22,Snacks,17:00,17:30,0,False,Break,0,, ,False,False,False,0
+2025-01-22,Vid Rec Loreal,17:30,18:00,30,False,Project,4,Loreal,,False,False,False,0
+2025-01-22,Differential 1,18:00,18:15,50,False,Academics_Selfstudy,7,Math,,False,False,False,0
+2025-01-22,Work,18:15,19:15,0,False,Unspecified,0,, ,False,False,False,0
+2025-01-22,Dinner,19:15,19:45,10,False,Break,1,, ,False,False,False,0
+2025-01-22,Work,19:45,21:00,0,False,Unspecified,0,, ,False,False,False,0
+2025-01-22,Work,21:00,22:00,0,False,Unspecified,0,, ,False,False,False,0
+2025-01-22,Prabal Meet,22:00,00:00,0,False,Social,0,, ,False,False,False,0
+2025-02-16,Revived By Sleeping Posture,03:00,03:30,50,True,revived,7,R_Sleeping_posture,,True,True,True,0
+2025-02-16,Morning Walk,03:30,04:15,50,True,Yoga_and_Wellness,7,R_Brain_conditioning, ,True,True,True,0
+2025-02-16,Untimely Snacks And Social,04:15,06:00,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Goggins Purification Feeding,06:00,06:30,100,True,revived,14,R_Brain_conditioning,,True,True,True,0
+2025-02-16,Fixing Tracking Measurements,06:30,07:00,150,True,revived,21,R_Brain_conditioning,,True,True,True,0
+2025-02-16,Breakfast,07:00,07:35,10,True,Break,1,, ,True,True,True,0
+2025-02-16,Wasted On Youtube + Afraid To Work,07:50,10:00,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Deviated By Alarm Fail Startday,08:00,13:00,0,True,Deviated,0,D_by_alarm_fail_startday,,True,True,True,0
+2025-02-16,Released Semen,10:00,10:10,0,True,Deviated,0,D_by_Tamas_overload,Semen_wasted,True,True,True,0
+2025-02-16,Purification By Monihini,10:00,10:50,100,True,revived,14,R_Brain_conditioning,,True,True,True,0
+2025-02-16,Afraid To Work It Seems A Lost Cause No Where To Start,11:30,12:00,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Deviated By Meaningless Indiscipline,12:00,13:00,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Lunch,13:00,13:15,10,True,Break,1,, ,True,True,True,0
+2025-02-16,Talks With Nabarup,13:15,14:00,0,True,Social,0,, ,True,True,True,0
+2-16,Lab,14:00,17:00,80,True,Academic_Classes,11,Lab,,True,True,True,0
+2025-02-16,Deviated By Meaningless Indiscipline,14:00,14:45,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Sleep Fail Due To Rudraksh,14:45,16:00,0,True,Deviated,0,D_by_phone_urge,,True,True,True,0
+2025-02-16,Wasted On Youtube + Afraid To Work,16:00,18:00,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Released Semen,18:00,18:10,0,True,Deviated,0,D_by_extreme_unease,Semen_wasted ,True,True,True,0
+2025-02-16,Sleep,18:10,19:30,0,True,Sleep,0,, ,True,True,True,0
+2025-02-16,Snacks,17:00,17:30,0,True,Break,0,, ,True,True,True,0
+2025-02-16,Deviated By Meaningless Indiscipline,17:30,19:30,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-02-16,Dinner,19:30,20:00,10,True,Break,1,, ,True,True,True,0
+2025-02-16,Dinner,19:30,20:30,10,True,Break,1,, ,True,True,True,0
+2025-02-16,Rishi Raj Meet,20:00,20:30,30,True,Project,4,RK_Case_study,,True,True,True,0
+2025-02-16,Whatapp,20:30,23:30,0,True,Deviated,0,DE_by_no_energy,,True,True,True,0
+2025-02-16,LinkedIn Strategy,21:40,22:30,50,True,Side_Business,7,LinkedIn,,True,True,True,0
+2025-02-16,Case Meet,22:30,23:30,60,True,Project,8,RK_Case_study,,True,True,True,0
+2025-02-16,Sleep,23:30,04:30,0,True,Sleep,0,, ,True,True,True,0
+2025-02-16,DC Meet,23:30,00:30,0,True,Social,0,DC, ,True,True,True,0
+2025-02-17,Study Session,07:40,09:10,180,False,Academics_Selfstudy,25,AppThermo,,False,False,False,0
+2025-02-17,Study Session,11:00,12:30,180,False,Academics_Selfstudy,25,AppThermo,,False,False,False,0
+2025-02-17,Sleep,01:00,07:30,100,True,Sleep,14,, ,True,True,True,0
+2025-02-17,Morning Walk,04:45,05:30,50,True,Yoga_and_Wellness,7,R_Brain_conditioning,,True,True,True,0
+2025-02-17,Study For Test,06:10,07:15,130,True,Academics_Selfstudy,18,Yoga,,True,True,True,0
+2025-02-17,Update Feynlist,07:15,07:48,25,True,Project,3,FeynList,,True,True,True,0
+2025-02-17,Breakfast,07:48,08:10,10,True,Break,1,R_Brain_conditioning, ,True,True,True,0
+2025-02-28,Wake Up,05:30,05:30,0,True,Sleep,0,, ,True,True,True,0
+2025-02-28,Breakfast,05:30,06:00,10,True,Break,1,, ,True,True,True,0
+2025-02-28,Daily Task List Gen,06:00,06:30,10,True,Unspecified,1,, ,True,True,True,0
+2025-02-28,Get Legal For Patil,06:30,06:35,5,True,Unspecified,1,, ,True,True,True,0
+2025-02-28,Bath,06:35,07:05,0,True,Unspecified,0,, ,True,True,True,0
+2025-02-28,Meditation Achala Arpanam,07:05,07:25,80,True,Yoga_and_Wellness,11,, ,True,True,True,0
+2025-02-28,Fix Room Energy (Case Study),07:25,08:25,100,True,Yoga_and_Wellness,14,, ,True,True,True,0
+2025-02-28,Dinner,08:25,08:55,10,True,Break,1,, ,True,True,True,0
+2025-02-28,Work on Legal docs of Drippit,22:30,23:59,80,True,Side_Business,13,Drippit,,True,True,True,0
+2025-03-10,Daily task list gen,04:21,04:32,10,True,Unspecified,1,,,True,True,True,0
+2025-03-10,Project Research,04:32,05:20,180,True,Project,25,Yoga_Project,Research,True,True,True,0
+2025-03-10,Revived By Sleeping Posture,05:00,05:05,50,True,revived,7,R_Sleeping_posture,,True,True,True,0
+2025-03-10,Brain R_Brain_conditioning,05:05,05:20,50,True,Yoga_and_Wellness,7,R_Brain_conditioning,,True,True,True,0
+2025-03-10,Deviated By Meaningless Indiscipline,05:20,06:30,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-03-10,Sleep,06:30,12:30,0,True,Sleep,0,,,True,True,True,0
+2025-03-10,Lunch,12:30,13:00,10,True,Break,1,,,True,True,True,0
+2025-03-10,Lab Work,13:00,14:00,30,True,Academic_Classes,4,Lab,,True,True,True,0
+2025-03-10,Lab Work,14:00,17:00,80,True,Academic_Classes,11,Lab,,True,True,True,0
+2025-03-10,Snacks,17:00,17:30,0,True,Break,0,,,True,True,True,0
+2025-03-10,Glass Fix,17:30,18:30,30,True,Unspecified,4,,,True,True,True,0
+2025-03-10,Meet with Bhumika,18:30,19:30,30,True,Social,4,,,True,True,True,0
+2025-03-10,Meet with Biswaranjan Barik,19:30,21:30,30,True,Social,4,,,True,True,True,0
+2025-03-10,Dinner,21:30,22:00,10,True,Break,1,,,True,True,True,0
+2025-03-10,DC Meet,22:00,00:30,30,True,Social,4,DC,,True,True,True,0
+2025-03-11,Case Meet,00:30,03:20,30,True,Project,4,RK_Case_study,,True,True,True,0
+2025-03-11,Daily task list gen,03:20,03:45,10,True,Unspecified,1,,,True,True,True,0
+2-11,Sleep,03:45,06:45,0,True,Sleep,0,,,True,True,True,0
+2025-03-11,Breakfast,06:45,07:00,10,True,Break,1,,,True,True,True,0
+2025-03-11,Yoga Class,07:00,10:00,80,True,Academic_Classes,11,Yoga,,True,True,True,0
+2025-06-03,Awaken & Hydrate (No Phone),05:00,05:15,20,False,Yoga_and_Wellness,2,Morning Ritual,Hydration,False,False,False,0
+2025-06-03,Pranayama & Meditation (Stillness),05:15,06:00,10,False,Yoga_and_Wellness,1,Breathing,Meditation,False,False,False,0
+2025-06-03,Mindset Priming & Day Setup (Shahastra),06:00,06:30,10,False,Yoga_and_Wellness,1,Affirmations,Goal Review,False,False,False,0
+2025-06-03,Attention Practice 1,06:30,06:37,10,False,Yoga_and_Wellness,1,,,False,False,False,0
+2025-06-03,WS1: Read Cracking Product Interview (Phone OFF),06:37,08:07,20,False,Self_Growth,2,Career Prep,Product Interview,False,False,False,0
+2025-06-03,Short Break (Stretch & Hydrate),08:07,08:17,10,False,Break,1,Stretch,Hydrate,False,False,False,0
+2025-06-03,Reading Session 1: Can't Hurt Me,08:17,08:57,10,False,Book_Reading,1,Self-Help,,False,False,False,0
+2025-06-03,Transition Break (Hydrate),08:57,09:07,10,False,Break,1,Hydrate,,False,False,False,0
+2025-06-03,Attention Practice 2,09:07,09:14,10,False,Yoga_and_Wellness,1,,,False,False,False,0
+2025-06-03,WS2: Advance Calculus (Phone OFF - MT SIR),09:14,11:14,60,False,Self_Growth,8,Math,Calculus,False,False,False,0
+2025-06-03,Short Break (Stretch & Hydrate),11:14,11:24,10,False,Break,1,Stretch,Hydrate,False,False,False,0
+2025-06-03,Reading Session 2: Lightbringer,11:24,12:04,10,False,Book_Reading,1,Fantasy,,False,False,False,0
+2025-06-03,Lunch Break (Mindful Eating Ritual - No Phone),12:04,12:44,10,False,Break,1,Mindful Eating,,False,False,False,0
+2025-06-03,Attention Practice 3,12:44,12:51,10,False,Yoga_and_Wellness,1,,,False,False,False,0
+2025-06-03,WS3: Research on Funnelling (Phone OFF - Body Hates It!),12:51,14:51,60,False,Self_Growth,8,Research,Funnelling,False,False,False,0
+2025-06-03,Short Break (Stretch & Hydrate),14:51,15:01,10,False,Break,1,Stretch,Hydrate,False,False,False,0
+2025-06-03,Reading Session 3: Lightbringer,15:01,15:41,10,False,Book_Reading,1,Fantasy,,False,False,False,0
+2025-06-03,Transition Break (Hydrate),15:41,15:51,10,False,Break,1,Hydrate,,False,False,False,0
+2025-06-03,Attention Practice 4,15:51,15:58,10,False,Yoga_and_Wellness,1,,,False,False,False,0
+2025-06-03,WS4: Solve Qs Cracking Product Interview (Phone OFF),15:58,17:58,60,False,Self_Growth,8,Career Prep Qs,Product Interview,False,False,False,0
+2025-06-03,Daily Gaming Break,17:58,18:43,10,False,ExtraActi,1,Gaming,,False,False,False,0
+2025-06-03,Day Review & Light Physical Activity,18:43,19:00,10,False,Yoga_and_Wellness,1,Reflection,Light Exercise,False,False,False,0
+2025-06-03,Dinner & Personal Time (No Work Thinking),19:00,21:00,10,False,Break,1,Personal Time,Relax,False,False,False,0
+2025-06-03,Wind-Down Ritual (No Screens Last 30m),21:00,21:45,10,False,Yoga_and_Wellness,1,Relaxation,Bed Prep,False,False,False,0
+2025-06-03,Final Stillness (Gratitude & Intention),21:45,22:00,10,False,Yoga_and_Wellness,1,Gratitude,Stillness,False,False,False,0
+2025-06-03,Sleep,22:00,05:00,0,False,Sleep,0,,,False,False,False,0
+2025-06-07,Get to know Marty Cagan,11:20,12:20,30,True,Self_Growth,5,Product,,True,True,True,0
+2025-06-07,Cashfree,12:20,13:20,30,False,Self_Growth,5,Product,,True,False,True,0
+2025-06-07,Read book cracking the product interview,13:20,13:50,10,True,Self_Growth,1,Product,,True,True,True,0
+2025-06-07,Text NexusHR (Meet 10:30 Plan),13:50,13:55,10,True,Side_Business,1,NexusHR,,True,True,True,0
+2025-06-07,Text Prakhar,13:55,14:00,10,True,Side_Business,1,Prakhar,,True,True,True,0
+2025-06-07,Text Sunitha,14:00,14:05,10,True,Work,1,Cashfree,,True,True,True,0
+2025-06-07,Mock Interview (Record Yourself),14:05,14:45,30,True,Self_Growth,4,Interview Prep,Mock,True,True,True,0
+2025-06-07,Get a coffee cup,14:45,14:50,10,True,Break,1,Coffee,,True,True,True,0
+2025-06-07,Attention Practice 1,14:50,14:57,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-07,Attention Practice 1,14:50,14:57,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-07,Analyse what we spoke map and rethink,14:57,16:57,60,False,Self_Growth,8,Interview Analysis,,False,False,False,0
+2025-06-07,CV practise,16:57,17:57,30,True,Self_Growth,4,CV Building,,True,True,True,0
+2025-06-07,BG check of Interviewer,17:57,18:57,30,True,Self_Growth,4,Interview Prep,BG Check,True,True,True,0
+2025-06-07,Attention Practice 2,18:57,19:04,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-07,Ask papa to bring plastic white bora,19:30,19:35,10,True,Unspecifiec,1,Family Task,,True,True,True,0
+2025-06-11,explore risk,07:40,08:15,20,True,Self_Growth,2,Product,,True,True,True,0
+2025-06-11,Manage data outflow limiting speed,08:15,08:25,10,True,ExtraActi,1,, ,True,True,True,0
+2025-06-11,turn down urge to use phone (20 Decisions),08:25,08:30,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-11,Steamlining Phone,08:30,09:25,30,True,Self_Growth,4,Optimisation,,True,True,True,0
+2025-06-11,Talk with didi,09:25,09:52,10,True,Social,1,didu,,True,True,True,0
+2025-06-11,Breakfast 2,09:52,10:05,10,True,Break,1,, ,True,True,True,0
+2025-06-11,Fix Feynlist master CSV,10:05,11:04,30,True,Project,4,Feynlist,,True,True,True,0
+2025-06-11,Attention Practice 1,11:04,11:11,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-11,Break,11:11,11:15,10,True,Break,1,, ,True,True,True,0
+2025-06-11,turn down urge to use phone (20 Decisions),11:15,11:20,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-11,Deviated to Water Fill,11:40,11:50,0,True,Deviated,0,D_by_lack_time_awareness,,True,True,True,0
+2025-06-11,Analyse Feynlist Analytics,11:20,12:12,30,True,Self_Growth,4,Feynlist Analytics,,True,True,True,0
+2025-06-11,Attention Practice 2,12:12,12:19,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-11,Feynlist Feature add,12:19,12:49,10,True,Project,1,Feynlist,Feature Add,True,True,True,0
+2025-06-11,Attention Practice 3,12:49,12:56,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-11,Analysis on NPCI,12:56,14:56,60,True,Self_Growth,8,NPCI,Analysis,True,True,True,0
+2025-06-11,Attention Practice 4,14:56,15:03,10,True,Yoga_and_Wellness,1,,,True,True,True,0
+2025-06-11,Stripe Radar Vs Riskshield,15:03,17:03,60,True,Self_Growth,8,Stripe/Riskshield,Analysis,True,True,True,0
+2025-06-12,Gave in phone urge,06:05,06:10,0,True,level_down,0,Discipline,,True,True,True,0
+2025-06-12,turn down urge to use phone (20 Decisions),12:25,12:30,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-12,Gave in phone urge,12:30,12:35,0,True,level_down,0,Discipline,,True,True,True,0
+2025-06-12,Gave in phone urge,12:35,12:40,0,True,level_down,0,Discipline,,True,True,True,0
+2025-06-13,Gave in phone urge,07:00,07:05,0,True,level_down,0,Discipline,,True,True,True,0
+2025-06-13,turn down urge to use phone (20 Decisions),10:10,10:15,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-14,Deviated due to sadness,07:00,10:00,0,True,Deviated,0,DE_by_sadness_of_inactivity,Sleep,True,True,True,0
+2025-06-14,revival,10:00,10:15,10,True,revived,1,Catalyst,20 decision affected,True,True,True,0
+2025-06-14,Brush and Fresh,10:00,10:30,10,True,Yoga_and_Wellness,1,Freshening Up,,True,True,True,0
+2025-06-14,Breakfast,10:30,10:40,10,True,Break,1,, ,True,True,True,0
+2025-06-14,Demo of Keka HR,10:40,12:00,40,True,Side_Business,5,NexusHR,Keka HR Demo,True,True,True,0
+2025-06-14,turn down urge to use phone (20 Decisions),13:00,13:05,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-14,Improving Schema NexusHR,13:00,13:30,10,True,Side_Business,1,NexusHR,Schema Improvement,True,True,True,0
+2025-06-14,call with sunitha,13:30,13:40,10,True,Self_Growth,1,Cashfree,,True,True,True,0
+2025-06-14,Celebrating with family,13:30,14:00,10,True,Social,1,Family,Celebration,True,True,True,0
+2025-06-14,Dashboard work,14:00,16:00,60,True,Side_Business,8,NexusHR,Dashboard,True,True,True,0
+2025-06-14,Meet NexusHR,16:00,16:30,10,True,Side_Business,1,NexusHR,Meet,True,True,True,0
+2025-06-14,dissipated,16:30,16:45,0,True,Deviated,0,D_by_meaningless_indicipline,,True,True,True,0
+2025-06-14,turn down urge to use phone (20 Decisions),16:45,16:50,10,True,level_up,1,Discipline,,True,True,True,0
+2025-06-14,updating Feynlist,16:15,17:00,20,True,Project,2,Feynlist,Update,True,True,True,0
+2025-06-14,DC morale boost,17:00,17:10,10,True,ExtraActi,1,DC,Morale Boost,True,True,True,0
+2025-06-14,Lunch,17:10,17:30,10,True,Break,1,, ,True,True,True,0
+2025-06-14,Product exploration,17:30,19:30,60,True,Self_Growth,8,Product,Exploration,True,True,True,0
+2025-06-14,Talks with Didu on GenAI advancements,19:30,20:00,10,True,Social,1,Didu,GenAI,True,True,True,0
+2025-06-14,Out with family,20:00,22:30,30,True,Social,4,Family,Out,True,True,True,0
+2025-06-14,dinner,22:30,23:00,10,True,Break,1,, ,True,True,True,0
+2025-06-14,talks with Didu,23:00,00:00,20,True,Social,2,Didu,Talks,True,True,True,0
+2025-06-15,gaming,00:00,00:45,20,True,Self_Growth,2,Gaming,,True,True,True,0
+2025-06-15,talks to Nabarup,00:45,01:00,10,True,Social,1,Nabarup,,True,True,True,0
+2025-06-15,Sleep,02:00,09:00,0,True,Sleep,0,, ,True,True,True,0
